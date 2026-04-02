@@ -1,0 +1,14 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/sanjanabhowal/Documents/C programs/graph'
+relocations:
+  - { offsetInCU: 0x26, offset: 0x26, size: 0x8, addend: 0x0, symName: _createNode, symObjAddr: 0x0, symBinAddr: 0x100003254, symSize: 0x40 }
+  - { offsetInCU: 0x99, offset: 0x99, size: 0x8, addend: 0x0, symName: _createNode, symObjAddr: 0x0, symBinAddr: 0x100003254, symSize: 0x40 }
+  - { offsetInCU: 0xCF, offset: 0xCF, size: 0x8, addend: 0x0, symName: _createGraph, symObjAddr: 0x40, symBinAddr: 0x100003294, symSize: 0x94 }
+  - { offsetInCU: 0x121, offset: 0x121, size: 0x8, addend: 0x0, symName: _insertEdge, symObjAddr: 0xD4, symBinAddr: 0x100003328, symSize: 0x23C }
+  - { offsetInCU: 0x18B, offset: 0x18B, size: 0x8, addend: 0x0, symName: _deleteEdge, symObjAddr: 0x310, symBinAddr: 0x100003564, symSize: 0x224 }
+  - { offsetInCU: 0x1E7, offset: 0x1E7, size: 0x8, addend: 0x0, symName: _displayList, symObjAddr: 0x534, symBinAddr: 0x100003788, symSize: 0xE4 }
+  - { offsetInCU: 0x243, offset: 0x243, size: 0x8, addend: 0x0, symName: _displayMatrix, symObjAddr: 0x618, symBinAddr: 0x10000386C, symSize: 0x33C }
+  - { offsetInCU: 0x355, offset: 0x355, size: 0x8, addend: 0x0, symName: _traversal, symObjAddr: 0x954, symBinAddr: 0x100003BA8, symSize: 0x2C }
+  - { offsetInCU: 0x379, offset: 0x379, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x980, symBinAddr: 0x100003BD4, symSize: 0x228 }
+...

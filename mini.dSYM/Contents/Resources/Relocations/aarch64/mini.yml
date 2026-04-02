@@ -1,0 +1,17 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/sanjanabhowal/Documents/C programs/mini'
+relocations:
+  - { offsetInCU: 0x26, offset: 0x26, size: 0x8, addend: 0x0, symName: _createContact, symObjAddr: 0x0, symBinAddr: 0x1000031CC, symSize: 0x5C }
+  - { offsetInCU: 0xA2, offset: 0xA2, size: 0x8, addend: 0x0, symName: _createContact, symObjAddr: 0x0, symBinAddr: 0x1000031CC, symSize: 0x5C }
+  - { offsetInCU: 0xE6, offset: 0xE6, size: 0x8, addend: 0x0, symName: _insertContact, symObjAddr: 0x5C, symBinAddr: 0x100003228, symSize: 0xE8 }
+  - { offsetInCU: 0x12A, offset: 0x12A, size: 0x8, addend: 0x0, symName: _findMin, symObjAddr: 0x144, symBinAddr: 0x100003310, symSize: 0x68 }
+  - { offsetInCU: 0x152, offset: 0x152, size: 0x8, addend: 0x0, symName: _deleteContact, symObjAddr: 0x1AC, symBinAddr: 0x100003378, symSize: 0x184 }
+  - { offsetInCU: 0x1DC, offset: 0x1DC, size: 0x8, addend: 0x0, symName: _searchExact, symObjAddr: 0x330, symBinAddr: 0x1000034FC, symSize: 0xB4 }
+  - { offsetInCU: 0x212, offset: 0x212, size: 0x8, addend: 0x0, symName: _searchPrefix, symObjAddr: 0x3E4, symBinAddr: 0x1000035B0, symSize: 0xBC }
+  - { offsetInCU: 0x244, offset: 0x244, size: 0x8, addend: 0x0, symName: _displayInorder, symObjAddr: 0x4A0, symBinAddr: 0x10000366C, symSize: 0x74 }
+  - { offsetInCU: 0x268, offset: 0x268, size: 0x8, addend: 0x0, symName: _displayPreorder, symObjAddr: 0x514, symBinAddr: 0x1000036E0, symSize: 0x74 }
+  - { offsetInCU: 0x28C, offset: 0x28C, size: 0x8, addend: 0x0, symName: _displayPostorder, symObjAddr: 0x588, symBinAddr: 0x100003754, symSize: 0x74 }
+  - { offsetInCU: 0x2B0, offset: 0x2B0, size: 0x8, addend: 0x0, symName: _printTree, symObjAddr: 0x5FC, symBinAddr: 0x1000037C8, symSize: 0xE4 }
+  - { offsetInCU: 0x2FE, offset: 0x2FE, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x6E0, symBinAddr: 0x1000038AC, symSize: 0x38C }
+...
